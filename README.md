@@ -51,7 +51,7 @@ Running both branches off the same trigger means the post goes live and gets log
 ## 📸 Screenshots
 
 **Form Submission**
-![Submission Form](screenshots\submission_form.jpg)
+![Submission Form](screenshots/submission_form.jpg)
 
 **Generated LinkedIn Post**
 ![Generated Post](screenshots/post_generated.jpg)
