@@ -4,7 +4,7 @@ An AI-powered LinkedIn content automation workflow built with Make.com, Google G
 
 An automated workflow that turns a simple form submission into a published LinkedIn post — while simultaneously logging the activity and sending an email notification. Built entirely on **Make.com** using **Google Gemini AI** for content generation.
 
-![Workflow Diagram](workflow-diagram.png)
+![Workflow Diagram](workflow-diagram..png)
 
 ## 🚀 Motivation
 
