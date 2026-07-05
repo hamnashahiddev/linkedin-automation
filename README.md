@@ -4,7 +4,7 @@
 
 An automated workflow that turns a simple form submission into a published LinkedIn post — while simultaneously logging the activity and sending an email notification. Built entirely on **Make.com** using **Google Gemini AI** for content generation.
 
-(![Workflow Diagram](workflow-diagram.png))
+(![Workflow Diagram](C:\Users\nn\Git demo\linkedin-automation\workflow-diagram.png))
 
 ## 🚀 Motivation
 
@@ -51,13 +51,13 @@ Running both branches off the same trigger means the post goes live and gets log
 ## 📸 Screenshots
 
 **Form Submission**
-![Submission Form](screenshots/submission-form.png)
+![Submission Form](C:\Users\nn\Git demo\linkedin-automation\screenshots\submission_form.jpg)
 
 **Generated LinkedIn Post**
-![Generated Post](screenshots/generated-post.png)
+![Generated Post](C:\Users\nn\Git demo\linkedin-automation\screenshots\post_generated.jpg)
 
 **Email Notification**
-![Email Notification](screenshots/email-notification.png)
+![Email Notification](C:\Users\nn\Git demo\linkedin-automation\screenshots\email.jpg)
 
 ## ⚙️ Setup Guide
 
