@@ -4,7 +4,7 @@
 
 An automated workflow that turns a simple form submission into a published LinkedIn post — while simultaneously logging the activity and sending an email notification. Built entirely on **Make.com** using **Google Gemini AI** for content generation.
 
-![Workflow Diagram](linkedin-automation/workflow-diagram.png)
+(![Workflow Diagram](workflow-diagram.png))
 
 ## 🚀 Motivation
 
